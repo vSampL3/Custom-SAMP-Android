@@ -444,7 +444,6 @@ public abstract class NvEventQueueActivity extends AppCompatActivity implements 
         NvUtil.getInstance().setActivity(this);
         NvAPKFileHelper.getInstance().setContext(this);
 
-        mHudManager = new HudManager(this);
 
         display = ((WindowManager)this.getSystemService(WINDOW_SERVICE)).getDefaultDisplay();
 
